@@ -2,7 +2,7 @@
 
 A responsive storefront built for the NEWM-N315 final project. I used Keurig’s coffee maker catalog as a reference to practice rendering products from local data, managing a shopping cart, and navigating between views in a single-page app.
 
-**Web 4 deployment:** Pending
+Web 4: [Final](https://in-info-web4.luddy.indianapolis.iu.edu/~karia/newm-n315/final)
 
 ## Features
 
@@ -45,13 +45,13 @@ npm run preview
 
 ## Project structure
 
-| Path | Purpose |
-| --- | --- |
-| `src/data/products.json` | Local catalog data |
-| `src/model/` | Product access, cart state, and cart totals |
-| `src/views/` | Catalog, product card, cart, and cart item templates |
-| `src/controllers/` | Routing and user interactions |
-| `src/scss/` | Shared styles, page styles, and responsive layouts |
+| Path                     | Purpose                                              |
+| ------------------------ | ---------------------------------------------------- |
+| `src/data/products.json` | Local catalog data                                   |
+| `src/model/`             | Product access, cart state, and cart totals          |
+| `src/views/`             | Catalog, product card, cart, and cart item templates |
+| `src/controllers/`       | Routing and user interactions                        |
+| `src/scss/`              | Shared styles, page styles, and responsive layouts   |
 
 Built with JavaScript, Sass, Vite, and Firebase.
 
