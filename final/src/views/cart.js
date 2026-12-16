@@ -72,7 +72,7 @@ export function cart(items, totals) {
           <span class="cart__summary-item-label">
             Order Total
             <svg class="cart__summary-item-label-icon" aria-hidden="true">
-              <use href="/icons/sprite.svg#info"></use>
+              <use href="./icons/sprite.svg#info"></use>
             </svg>
           </span>
           <span>$${orderTotal}</span>
@@ -80,7 +80,7 @@ export function cart(items, totals) {
 
         <button class="cart__summary-checkout" type="button">
           <svg class="cart__summary-checkout-icon" aria-hidden="true">
-            <use href="/icons/sprite.svg#shield-check"></use>
+            <use href="./icons/sprite.svg#shield-check"></use>
           </svg>
           Secure Checkout
         </button>
@@ -99,7 +99,7 @@ export function cart(items, totals) {
             class="cart__summary-express-checkout-icon"
             aria-hidden="true"
           >
-            <use href="/icons/sprite.svg#apple-pay"></use>
+            <use href="./icons/sprite.svg#apple-pay"></use>
           </svg>
         </button>
         <button class="cart__summary-express-checkout" type="button">
@@ -107,7 +107,7 @@ export function cart(items, totals) {
             class="cart__summary-express-checkout-icon"
             aria-hidden="true"
           >
-            <use href="/icons/sprite.svg#google-pay"></use>
+            <use href="./icons/sprite.svg#google-pay"></use>
           </svg>
         </button>
         <button class="cart__summary-express-checkout" type="button">
@@ -115,7 +115,7 @@ export function cart(items, totals) {
             class="cart__summary-express-checkout-icon"
             aria-hidden="true"
           >
-            <use href="/icons/sprite.svg#paypal"></use>
+            <use href="./icons/sprite.svg#paypal"></use>
           </svg>
         </button>
 
