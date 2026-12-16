@@ -80,12 +80,12 @@ export function productCard(product) {
             aria-label="${product.rating} out of 5 stars"
           >
             <svg class="product-card__stars-empty" aria-hidden="true">
-              <use href="/icons/sprite.svg#rating-stars"></use>
+              <use href="./icons/sprite.svg#rating-stars"></use>
             </svg>
 
             <!-- Filled stars based on rating -->
             <svg class="product-card__stars-filled" aria-hidden="true" style="--rating-fill: ${(product.rating / 5) * 100}%">
-              <use href="/icons/sprite.svg#rating-stars"></use>
+              <use href="./icons/sprite.svg#rating-stars"></use>
             </svg>
           </span>
 
@@ -98,7 +98,7 @@ export function productCard(product) {
 
         <span class="product-card__shipping">
           <svg class="product-card__shipping-icon" aria-hidden="true">
-            <use href="/icons/sprite.svg#shipping-truck"></use>
+            <use href="./icons/sprite.svg#shipping-truck"></use>
           </svg>
           Free Shipping
         </span>

@@ -55,7 +55,7 @@ export function cartItem({ product, quantity }) {
           disabled
         >
           <svg class="cart-item__quantity-icon" aria-hidden="true">
-            <use href="/icons/sprite.svg#minus"></use>
+            <use href="./icons/sprite.svg#minus"></use>
           </svg>
         </button>
 
@@ -75,7 +75,7 @@ export function cartItem({ product, quantity }) {
           aria-label="Increase quantity"
         >
           <svg class="cart-item__quantity-icon" aria-hidden="true">
-            <use href="/icons/sprite.svg#plus"></use>
+            <use href="./icons/sprite.svg#plus"></use>
           </svg>
         </button>
       </div>

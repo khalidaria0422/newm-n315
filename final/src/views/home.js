@@ -2,6 +2,12 @@
 
 import { productCard } from './product-card.js';
 
+// Import banner images for different screen sizes
+import bannerMobile from '../assets/images/coffee-makers-banner-mobile.webp';
+import bannerTabletPortrait from '../assets/images/coffee-makers-banner-tablet-portrait.webp';
+import bannerTabletLandscape from '../assets/images/coffee-makers-banner-tablet-landscape.webp';
+import bannerDesktop from '../assets/images/coffee-makers-banner-desktop.webp';
+
 export function home(products) {
   // Generate markup for all product cards
   const cardsMarkup = products.map(productCard).join('');
@@ -12,22 +18,22 @@ export function home(products) {
           <picture class="catalog__banner">
             <source
               media="(max-width: 550px)"
-              srcset="./src/assets/images/coffee-makers-banner-mobile.webp"
+              srcset="${bannerMobile}"
             />
             <source
               media="(max-width: 1024px)"
               srcset="
-                ./src/assets/images/coffee-makers-banner-tablet-portrait.webp
+                ${bannerTabletPortrait}
               "
             />
             <source
               media="(max-width: 1200px)"
               srcset="
-                ./src/assets/images/coffee-makers-banner-tablet-landscape.webp
+                ${bannerTabletLandscape}
               "
             />
             <img
-              src="./src/assets/images/coffee-makers-banner-desktop.webp"
+              src="${bannerDesktop}"
               alt="Coffee Makers Banner"
               class="catalog__banner-img"
             />
