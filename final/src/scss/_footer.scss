@@ -1,0 +1,177 @@
+@use 'variables' as *;
+
+.footer {
+  /**************************************************/
+  // Footer banner section
+  /**************************************************/
+  &__banner {
+    display: flex;
+    justify-content: space-between;
+
+    padding-block: $spacing-4;
+
+    background-color: $color-brand-light;
+    color: $color-text-inverse;
+    font-size: $font-size-sm;
+    letter-spacing: 0.05em;
+  }
+
+  &__banner-section {
+    display: flex;
+    align-items: center;
+    gap: $spacing-4;
+  }
+
+  &__banner-link {
+    display: flex;
+    align-items: center;
+    gap: $spacing-2;
+  }
+
+  &__banner-map-pin {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  &__banner-phone {
+    display: none;
+
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  &__banner-icon {
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+
+  /**************************************************/
+  // Footer main section
+  /**************************************************/
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) 1.5fr;
+    gap: $spacing-8;
+
+    padding-top: $spacing-2;
+    padding-bottom: $spacing-8;
+
+    font-size: 1.3rem;
+    letter-spacing: 0.05em;
+
+    border-bottom: 1px solid rgba($color-border, 0.5);
+  }
+
+  &__grid-item {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-8;
+  }
+
+  &__grid-list {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-2;
+  }
+
+  &__grid-title {
+    margin-bottom: $spacing-4;
+
+    font-size: $font-size-xl;
+    font-weight: $font-weight-normal;
+  }
+
+  &__grid-link:hover {
+    color: rgba($color-text, 0.7);
+
+    border-bottom: 2px solid $color-border-strong;
+  }
+
+  &__grid-text {
+    margin-bottom: $spacing-8;
+
+    font-size: $font-size-sm;
+  }
+
+  &__grid-form {
+    display: flex;
+
+    margin-bottom: $spacing-8;
+  }
+
+  &__grid-input {
+    width: 65%;
+
+    padding: $spacing-2 $spacing-4;
+
+    border: 2px solid rgba($color-border, 0.5);
+    border-right: none;
+    border-radius: $border-radius-sm;
+
+    &::placeholder {
+      font-weight: $font-weight-semibold;
+      letter-spacing: 0.05em;
+    }
+
+    &:focus {
+      outline: none;
+    }
+  }
+
+  &__grid-button {
+    flex: 1;
+
+    background-color: $color-background;
+    font-weight: $font-weight-semibold;
+    letter-spacing: 0.05em;
+
+    border: 2px solid $color-accent;
+    border-radius: $border-radius-sm;
+
+    &:hover {
+      background-color: $color-accent;
+    }
+  }
+
+  &__grid-country {
+    display: flex;
+    align-items: center;
+    gap: $spacing-4;
+  }
+
+  &__grid-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    padding: $spacing-1;
+
+    border: 1px solid rgba($color-border, 0.5);
+    border-radius: 50%;
+  }
+
+  /**************************************************/
+  // Footer bottom section
+  /**************************************************/
+  &__bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-12;
+
+    padding-top: $spacing-4;
+    padding-bottom: $spacing-12;
+
+    font-size: $font-size-xs;
+    letter-spacing: 0.05em;
+    font-style: italic;
+  }
+
+  &__bottom-content {
+    display: flex;
+    gap: $spacing-4;
+  }
+
+  &__bottom-list {
+    display: flex;
+    gap: $spacing-4;
+  }
+}

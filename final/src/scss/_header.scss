@@ -1,0 +1,370 @@
+@use 'variables' as *;
+
+.announcement {
+  position: relative;
+
+  padding-block: $spacing-2;
+
+  background-color: $color-accent;
+
+  &__text {
+    font-weight: $font-weight-bold;
+    font-size: $font-size-sm;
+    text-align: center;
+  }
+
+  &__link {
+    color: inherit;
+    text-decoration: underline;
+  }
+
+  &__close {
+    position: absolute;
+    top: 50%;
+    right: $spacing-3;
+    transform: translateY(-50%);
+
+    border: none;
+    background: none;
+
+    cursor: pointer;
+  }
+
+  &__icon {
+    display: block;
+
+    width: 2rem;
+    height: 2rem;
+  }
+}
+
+.header {
+  background-color: $color-header;
+
+  /**************************************************/
+  // Header main section
+  /**************************************************/
+  // Logo height based on the aspect ratio of 141:24 of the original Keurig logo
+  $logo-width: 18rem;
+  $logo-height: calc($logo-width * (24 / 141));
+
+  &__main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 3rem;
+  }
+
+  &__brands {
+    display: flex;
+  }
+
+  &__logo {
+    display: block;
+
+    width: $logo-width;
+    height: $logo-height;
+    border-right: 1px solid $color-brand;
+  }
+
+  &__logo-alta {
+    display: block;
+
+    width: 6rem;
+    height: $logo-height;
+    margin-left: $spacing-3;
+    margin-right: $spacing-8;
+  }
+
+  &__search-field {
+    position: relative;
+
+    width: 30%;
+  }
+
+  &__search-icon {
+    position: absolute;
+    top: 50%;
+    left: $spacing-5;
+    transform: translateY(-50%);
+
+    width: 3rem;
+    height: 3rem;
+
+    pointer-events: none;
+  }
+
+  &__search {
+    width: 100%;
+    height: $spacing-10;
+    padding-left: $spacing-16;
+    padding-right: $spacing-5;
+
+    background-color: rgba($color-background, 0.7);
+    font-size: $font-size-sm;
+
+    border: 1px solid rgba($color-border, 0.5);
+    border-radius: $border-radius-pill;
+
+    &::placeholder {
+      color: $color-text;
+      font-weight: $font-weight-semibold;
+    }
+
+    &:focus {
+      outline: 1px solid $color-border-strong;
+    }
+
+    &::-webkit-search-decoration {
+      -webkit-appearance: none;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    gap: $spacing-4;
+    align-items: center;
+  }
+
+  &__shipping,
+  &__shipping--mobile {
+    margin-right: $spacing-10;
+    padding-left: $spacing-2;
+
+    font-size: 1.3rem;
+    font-weight: $font-weight-medium;
+    letter-spacing: 0.1em;
+    text-align: center;
+  }
+
+  &__action {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: $spacing-2;
+
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+
+    border-radius: $border-radius-menu;
+
+    &:hover {
+      background-color: rgba($color-background, 0.7);
+    }
+  }
+
+  &__action-icon {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  &__cart-count {
+    position: absolute;
+    top: -0.3rem;
+    right: -0.3rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 2.5rem;
+    height: 2.5rem;
+
+    background-color: #000;
+    color: $color-text-inverse;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-bold;
+
+    border-radius: 50%;
+  }
+
+  /**************************************************/
+  // Header navigation section
+  /**************************************************/
+  &__nav {
+    padding-top: $spacing-6;
+    padding-bottom: $spacing-4;
+
+    font-size: clamp(0.4rem, 1vw, $font-size-xl);
+    font-weight: $font-weight-semibold;
+    letter-spacing: 0.05em;
+    text-wrap: nowrap;
+  }
+
+  &__nav-list {
+    display: flex;
+    gap: clamp($spacing-1, 1.5vw, $spacing-8);
+  }
+
+  &__nav-link {
+    display: flex;
+    align-items: center;
+    gap: $spacing-2;
+
+    padding: $spacing-2;
+
+    border-radius: $border-radius-pill;
+
+    &:hover {
+      background-color: rgba($color-background, 0.7);
+    }
+
+    &-k-cup {
+      gap: 0;
+    }
+  }
+
+  &__nav-icon {
+    width: 1em;
+    height: 1em;
+  }
+
+  &__nav-deals {
+    color: $color-sale;
+  }
+
+  /**************************************************/
+  // Header mobile navigation
+  /**************************************************/
+  &__menu {
+    display: none;
+    width: fit-content;
+  }
+
+  &__menu-icon {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  /**************************************************/
+  // Header mobile actions
+  /**************************************************/
+  &__actions--mobile {
+    display: none;
+
+    padding-top: $spacing-2;
+    padding-bottom: $spacing-5;
+
+    background-color: rgba($color-background, 0.5);
+  }
+
+  &__actions--mobile-welcome {
+    margin-bottom: $spacing-2;
+
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-semibold;
+  }
+
+  &__actions--mobile-content {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 1.3rem;
+    font-weight: $font-weight-semibold;
+    letter-spacing: 0.1em;
+  }
+
+  &__actions--mobile-auth {
+    display: flex;
+    gap: $spacing-3;
+  }
+
+  &__action--mobile {
+    border-bottom: 1px solid rgba($color-border, 0.2);
+
+    &:hover {
+      border-color: $color-border;
+    }
+  }
+
+  &__shipping--mobile {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.1rem;
+  }
+
+  /**************************************************/
+  // Header mobile utilities
+  /**************************************************/
+  &__mobile-utilities-list {
+    display: none;
+    background-color: rgba($color-background, 0.5);
+    color: $color-brand;
+  }
+
+  &__mobile-utility {
+    width: auto;
+    margin-inline: -$spacing-4;
+    padding-inline: $spacing-6;
+    padding-block: $spacing-2;
+
+    border-bottom: 2px solid rgba($color-border, 0.1);
+  }
+
+  &__mobile-utility-link:hover {
+    color: rgba($color-brand, 0.7);
+  }
+}
+
+.promotional-strip {
+  padding-block: $spacing-5;
+
+  background-color: $color-brand-light;
+  color: $color-text-inverse;
+
+  &__item {
+    flex: 1;
+    min-width: 0;
+
+    padding-inline: $spacing-4;
+
+    font-size: $font-size-xs;
+    letter-spacing: 0.05em;
+    text-align: center;
+
+    &:not(:last-child) {
+      border-right: 1px solid #fff;
+    }
+  }
+
+  &__details {
+    background: none;
+    color: inherit;
+    font-size: $font-size-xs;
+    text-decoration: underline;
+
+    border: none;
+    cursor: default;
+  }
+
+  // /**************************************************
+  //  Promotional strip carousel
+  //  **************************************************/
+  &__viewport {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  &__track {
+    display: flex;
+  }
+
+  &__arrow {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  &__previous,
+  &__next {
+    display: none;
+  }
+
+  &__pagination {
+    display: none;
+  }
+}

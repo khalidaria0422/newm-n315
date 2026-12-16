@@ -1,0 +1,84 @@
+@use 'variables' as *;
+
+.catalog {
+  &__guide {
+    padding-block: $spacing-8;
+
+    background-color: $color-guide;
+    color: $color-brand;
+    font-size: 1.3rem;
+    font-weight: $font-weight-semibold;
+    letter-spacing: 0.05em;
+  }
+
+  &__guide-header {
+    padding-inline: 8rem;
+
+    text-align: center;
+  }
+
+  &__guide-title {
+    margin-bottom: $spacing-6;
+
+    font-size: 3.6rem;
+    font-weight: $font-weight-extrabold;
+  }
+
+  &__guide-categories-list {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: $spacing-4;
+
+    margin-bottom: $spacing-8;
+
+    font-size: 1.3rem;
+    font-weight: $font-weight-extrabold;
+  }
+
+  &__guide-category {
+    display: block;
+
+    padding-block: $spacing-3;
+
+    background-color: $color-brand;
+    color: $color-text-inverse;
+
+    border-radius: 2rem;
+  }
+
+  &__guide-subtitle {
+    margin-block: $spacing-4 $spacing-2;
+
+    font-size: 2.6rem;
+    font-weight: $font-weight-extrabold;
+  }
+
+  &__guide-list-title {
+    margin-top: $spacing-2;
+  }
+
+  &__guide-list {
+    margin-block: $spacing-2 $spacing-4;
+    padding-left: $spacing-6;
+
+    list-style-position: inside;
+    list-style-type: disc;
+  }
+
+  &__guide-inline-link {
+    color: $color-link-secondary;
+
+    &:hover {
+      color: darken($color-link-secondary, 10%);
+    }
+  }
+
+  &__guide-faq-question {
+    margin-top: $spacing-2;
+
+    color: #21252a;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-extrabold;
+    line-height: 1;
+  }
+}

@@ -1,0 +1,126 @@
+/**************************************************
+ * COLORS
+ **************************************************/
+
+/* Backgrounds */
+$color-background: #ffffff;
+$color-header: #ece9e4;
+$color-guide: #faf8f5;
+
+/* Text */
+$color-text: #333333;
+$color-text-dark: #2d2a26;
+$color-text-muted: #68676b;
+$color-text-inverse: #ffffff;
+
+/* Brand and promotions */
+$color-brand: #3b1800;
+$color-brand-light: #473036;
+$color-brand-extra-light: #6b4f51;
+$color-accent: #ffc72c;
+$color-sale: #d51610;
+
+$color-badge-lavender: #ddccff;
+$color-badge-pink: #ff99aa;
+$color-badge-mint: #ccffdd;
+$color-badge-yellow: #ffee99;
+$color-badge-blue: #99ddff;
+
+/* Controls and interactive elements */
+$color-link-secondary: #007bff;
+
+$color-swatch-black: #000000;
+$color-swatch-white: #ffffff;
+$color-swatch-charcoal: #343434;
+$color-swatch-charcoal-dark: #2c2c33;
+$color-swatch-silver: #a3a7a8;
+$color-swatch-gray-dark: #88817d;
+$color-swatch-gray: #999494;
+$color-swatch-gray-light: #a9a9a6;
+$color-swatch-gray-warm: #ccc3c3;
+$color-swatch-beige: #c4b8aa;
+$color-swatch-off-white: #f4f2f2;
+$color-swatch-cream: #f2efed;
+$color-swatch-purple: #2a07c1;
+$color-swatch-lavender: #d097cf;
+$color-swatch-crimson: #aa273b;
+$color-swatch-red-dark: #952023;
+$color-swatch-blue: #578295;
+$color-swatch-blue-light: #6e93a6;
+
+/* Borders and controls */
+$color-border: #999999;
+$color-border-strong: #000000;
+$color-buy-border: #f1be48;
+
+/* Status colors */
+$color-success: #5d9047;
+$color-success-background: #e6eee0;
+$color-error: #ca3531;
+$color-error-icon: #ca1017;
+
+/**************************************************
+ * TYPOGRAPHY
+ **************************************************/
+
+$font-family-base: 'Plus Jakarta Sans', sans-serif;
+
+/* Font sizes */
+$font-size-xs: 1.2rem;
+$font-size-sm: 1.4rem;
+$font-size-base: 1.6rem;
+$font-size-lg: 1.8rem;
+$font-size-xl: 2rem;
+$font-size-2xl: 2.4rem;
+$font-size-3xl: 3.2rem;
+
+/* Font weights */
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+
+/* Line heights */
+$line-height-tight: 1.25;
+$line-height-normal: 1.5;
+
+/**************************************************
+ * SPACING
+ **************************************************/
+
+$spacing-1: 0.4rem;
+$spacing-2: 0.8rem;
+$spacing-3: 1.2rem;
+$spacing-4: 1.6rem;
+$spacing-5: 2rem;
+$spacing-6: 2.4rem;
+$spacing-8: 3.2rem;
+$spacing-10: 4rem;
+$spacing-12: 4.8rem;
+$spacing-16: 6.4rem;
+
+/**************************************************
+ * BORDERS AND SHADOWS
+ **************************************************/
+
+$border-radius-sm: 0.2rem;
+$border-radius-menu: 1rem;
+$border-radius-pill: 9999px;
+
+$shadow-menu: 0 0.3rem 1rem rgb(0 0 0 / 30%);
+
+/**************************************************
+ * MOTION
+ **************************************************/
+
+$transition-fast: 150ms;
+$transition-base: 250ms;
+
+/**************************************************
+ * LAYERS
+ **************************************************/
+
+$z-index-header: 100;
+$z-index-overlay: 200;
+$z-index-dropdown: 300;

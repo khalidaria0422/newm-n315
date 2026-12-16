@@ -1,0 +1,552 @@
+@use 'variables' as *;
+
+@media (max-width: 1280px) {
+  /**************************************************/
+  // Catalog section
+  /**************************************************/
+  .catalog {
+    /**************************************************/
+    // Catalog guide section
+    /**************************************************/
+    .container-guide {
+      padding-inline: 8rem;
+    }
+
+    &__guide {
+      font-size: 1.3rem * 0.8;
+      line-height: 1.9;
+    }
+
+    &__guide-title {
+      font-size: 3.6rem * 0.8;
+      margin-bottom: $spacing-4;
+    }
+
+    &__guide-categories-list {
+      font-size: 1.3rem * 0.8;
+    }
+
+    &__guide-subtitle {
+      font-size: 2.6rem * 0.7;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  /**************************************************/
+  // Catalog section
+  /**************************************************/
+  .catalog {
+    /**************************************************/
+    // Catalog header section
+    /**************************************************/
+    &__banner {
+      &-img {
+        margin-bottom: $spacing-3;
+      }
+    }
+  }
+
+  /**************************************************/
+  // Cart section
+  /**************************************************/
+  .cart {
+    &__content {
+      flex-direction: column;
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  /**************************************************/
+  // Catalog section
+  /**************************************************/
+  .catalog {
+    /**************************************************/
+    // Catalog guide section
+    /**************************************************/
+    &__guide {
+      font-size: 1.3rem * 0.85;
+    }
+
+    &__guide-header {
+      padding-inline: 0;
+    }
+
+    .container-guide {
+      padding-inline: 6rem;
+    }
+
+    &__guide-categories-list {
+      grid-template-columns: repeat(2, minmax(0, 25rem));
+      justify-content: center;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  /**************************************************/
+  // Header section
+  /**************************************************/
+  .header {
+    /**************************************************/
+    // Header main section
+    /**************************************************/
+    $logo-width: 12rem;
+    $logo-height: calc($logo-width * (24 / 141));
+
+    &__main {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      row-gap: $spacing-1;
+
+      padding-block: $spacing-2;
+      padding-inline: $spacing-4;
+    }
+
+    &__menu {
+      display: block;
+    }
+
+    &__brands {
+      justify-self: center;
+    }
+
+    &__logo {
+      width: $logo-width;
+      height: $logo-height;
+      padding-inline: $spacing-1;
+
+      border-right: none;
+    }
+
+    &__search-field {
+      grid-column: span 3;
+      justify-self: center;
+
+      width: 98%;
+    }
+
+    /**************************************************/
+    // Header action section
+    /**************************************************/
+    &__actions {
+      grid-row: 1;
+      grid-column: 3;
+      justify-self: end;
+      gap: $spacing-1;
+    }
+
+    /**************************************************/
+    // Header navigation section
+    /**************************************************/
+    &__nav {
+      padding-inline: $spacing-4;
+
+      color: $color-brand-extra-light;
+      font-size: 2.6rem;
+      font-weight: $font-weight-bold;
+    }
+
+    &__nav-list {
+      flex-direction: column;
+      gap: $spacing-8;
+    }
+
+    // Hide certain header elements on mobile
+    &__brand,
+    &__action-label,
+    &__shipping,
+    &__action-support,
+    &__nav,
+    &__menu--close {
+      display: none;
+    }
+  }
+
+  /**************************************************/
+  // Catalog section
+  /**************************************************/
+  .catalog {
+    /**************************************************/
+    // Catalog header section
+    /**************************************************/
+    &__sort-and-filter {
+      display: block;
+    }
+
+    &__toolbar {
+      display: none;
+    }
+
+    /**************************************************/
+    // Catalog products section
+    /**************************************************/
+    &__products {
+      grid-template-columns: repeat(3, 1fr);
+      column-gap: 1.5rem;
+      row-gap: 1rem;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  /**************************************************/
+  // Header section
+  /**************************************************/
+  /**************************************************/
+  // Carousel section
+  /**************************************************/
+  .promotional-strip {
+    position: relative;
+
+    background-color: $color-background;
+    color: $color-text;
+
+    &__item {
+      flex: 0 0 100%;
+
+      &:not(:last-child) {
+        border-right: none;
+      }
+    }
+
+    &__details {
+      display: block;
+
+      margin-top: $spacing-1;
+    }
+
+    /**************************************************/
+    // Carousel chevrons
+    /**************************************************/
+
+    &__previous,
+    &__next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+
+      display: block;
+
+      color: rgba($color-text, 0.8);
+
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    &__previous {
+      left: $spacing-4;
+    }
+
+    &__next {
+      right: $spacing-4;
+    }
+
+    /**************************************************/
+    // Carousel pagination
+    /**************************************************/
+
+    &__pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: $spacing-2;
+
+      margin-top: $spacing-2;
+    }
+
+    &__dot {
+      display: grid;
+      place-items: center;
+
+      // Outer clickable area for the dot
+      width: $spacing-4;
+      height: $spacing-4;
+
+      border-radius: 50%;
+
+      // Inactive dot style
+      &::before {
+        content: '';
+
+        width: $spacing-1;
+        height: $spacing-1;
+
+        background-color: rgba($color-border-strong, 0.3);
+
+        border-radius: inherit;
+      }
+
+      // Active dot style
+      &[aria-current='true'] {
+        width: $spacing-2;
+        height: $spacing-2;
+        background-color: rgba($color-border-strong, 0.8);
+      }
+    }
+  }
+
+  /**************************************************/
+  // Catalog section
+  /**************************************************/
+  .catalog {
+    /**************************************************/
+    // Catalog guide section
+    /**************************************************/
+    .container-guide {
+      padding-inline: 5rem;
+    }
+
+    /**************************************************/
+    // Catalog products section
+    /**************************************************/
+    &__products {
+      grid-template-columns: repeat(2, 1fr);
+      column-gap: $spacing-5;
+    }
+  }
+
+  /**************************************************/
+  // Cart section
+  /**************************************************/
+  .cart {
+    &__empty-text {
+      font-size: 2.7rem;
+    }
+
+    &-item {
+      grid-template-columns: 12rem minmax(0, 1fr) max-content;
+
+      grid-template-areas:
+        'image details actions'
+        'unit-price unit-price unit-price'
+        'quantity total total';
+
+      &__actions {
+        display: grid;
+
+        &-divider {
+          display: none;
+        }
+      }
+
+      &__title {
+        font-size: $font-size-lg;
+      }
+    }
+  }
+
+  /**************************************************/
+  // Footer section
+  /**************************************************/
+  .footer {
+    // Extend width to account for negative margins on the sides
+    $full-width: calc(100% + #{$spacing-6} * 2);
+
+    /**************************************************/
+    // Footer banner section
+    /**************************************************/
+    &__banner {
+      position: relative;
+
+      flex-direction: column;
+      align-items: center;
+
+      font-size: 1.5rem;
+      font-weight: $font-weight-bold;
+    }
+
+    &__banner-section:first-child {
+      display: flex;
+      flex-direction: column;
+
+      width: $full-width;
+      padding-bottom: $spacing-4;
+
+      border-bottom: 1px solid rgba($color-accent, 0.5);
+    }
+
+    &__banner-map-pin,
+    &__banner-phone {
+      position: absolute;
+      left: $spacing-4;
+    }
+
+    &__banner-phone {
+      display: block;
+      transform: translateY(50%);
+    }
+
+    &__banner-link:last-child {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    &__banner-section:last-child {
+      display: flex;
+      gap: $spacing-12;
+
+      padding-top: $spacing-4;
+    }
+
+    &__banner-bull-separator,
+    &__banner-follow-us {
+      display: none;
+    }
+
+    /**************************************************/
+    // Footer main Section
+    /**************************************************/
+    &__grid {
+      display: flex;
+      flex-direction: column;
+
+      text-align: center;
+
+      border-bottom: none;
+    }
+
+    &__grid-utilities {
+      margin-inline: -#{$spacing-4};
+      padding: $spacing-2 $spacing-8 $spacing-5;
+
+      text-align: left;
+
+      border-block: 1px solid rgba($color-border, 0.5);
+    }
+
+    &__grid-input {
+      width: 70%;
+    }
+
+    /**************************************************/
+    // Footer bottom Section
+    /**************************************************/
+    &__bottom {
+      align-items: flex-start;
+
+      padding-top: 0;
+    }
+
+    &__bottom-content {
+      flex-direction: column;
+    }
+
+    &__bottom-list {
+      flex-direction: column;
+    }
+
+    &__bottom-trademark {
+      text-align: center;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  /**************************************************/
+  // Catalog section
+  /**************************************************/
+  .catalog {
+    /**************************************************/
+    // Catalog guide section
+    /**************************************************/
+    .container-guide {
+      padding-inline: 3rem;
+    }
+
+    &__guide-title {
+      font-size: 3.6rem * 0.7;
+    }
+
+    &__guide-categories-list {
+      grid-template-columns: repeat(1, minmax(0, 25rem));
+    }
+  }
+
+  /**************************************************/
+  // Cart section
+  /**************************************************/
+  .cart {
+    &-item {
+      &__title {
+        font-size: $font-size-base;
+      }
+
+      &__actions {
+        font-size: $font-size-xs;
+      }
+    }
+  }
+}
+
+@media (max-width: 550px) {
+  /**************************************************/
+  // Cart section
+  /**************************************************/
+  .cart {
+    &__banner {
+      display: none;
+    }
+
+    &-item {
+      &__title {
+        font-size: $font-size-sm;
+      }
+
+      &__actions {
+        font-size: 1rem;
+      }
+
+      &__button--save {
+        display: none;
+      }
+
+      &__total {
+        .cart-item__original-price {
+          font-size: $font-size-xl;
+        }
+
+        .cart-item__price {
+          font-size: $font-size-2xl;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .catalog {
+    &__products {
+      grid-template-columns: repeat(1, 1fr);
+      column-gap: 0;
+      row-gap: $spacing-3;
+    }
+  }
+}
+
+@media (max-width: 430px) {
+  .cart {
+    &-item {
+      &__title {
+        font-size: 1rem;
+      }
+
+      &__button--save {
+        display: none;
+      }
+
+      &__total {
+        .cart-item__original-price {
+          font-size: $font-size-base;
+        }
+
+        .cart-item__price {
+          font-size: $font-size-lg;
+        }
+      }
+    }
+  }
+}
